@@ -8,9 +8,9 @@ Pradeepika Kolluruu Class ID:12
 Creating a basic android application using Ionic Framework ( login, signup pages with a mashup of 2 web service pages)
 
 ### Main Objective:
-Task-1: Creating basic Log In and Sign Up pages using ionic tags and local storage functionalities 
-Task-2: Creating a mashup of 2 web service APIs related to the knowledge services/AI/machine Learning
-Task-3: Creating Unit Testing environment using Jasmine and Karma, and Writing at least 3 unit test cases for the ionic application.
+Task-1: Creating basic Log In and Sign Up pages using ionic tags and local storage functionalities    
+Task-2: Creating a mashup of 2 web service APIs related to the knowledge services/AI/machine Learning     
+Task-3: Creating Unit Testing environment using Jasmine and Karma, and Writing at least 3 unit test cases for the ionic application.   
 
 ### Design and Implementation for each of the above tasks:
 
@@ -52,6 +52,6 @@ Task-3: Creating Unit Testing environment using Jasmine and Karma, and Writing a
 5) We have written unit testing for registration page by executing saveUserDetails function and expecting to have the values in the localstorage function.
 6) All the values set in the local storage will be removed after the unit testing is done.
 
-Conclusion:
+### Conclusion:
 We have learnt how to write an android applications using Ionic. It is almost similar to developing web applications just that html pages differ by the tags.
 We have learnt how to write unit testing using karma and Jasmine.
