@@ -1,6 +1,6 @@
 # Simple Ionic Application
 
-### Team:
+### Team: ID: 6-1
 Sindhusha Tiyyagura Class ID:24   
 Pradeepika Kolluruu Class ID:12   
 
