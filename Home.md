@@ -2,7 +2,7 @@
 
 ### Team: ID: 6-1
 Sindhusha Tiyyagura Class ID:24   
-Pradeepika Kolluruu Class ID:12   
+Pradeepika Kolluru Class ID:12   
 
 ### Introduction:
 Creating a basic android application using Ionic Framework ( login, signup pages with a mashup of 2 web service pages)
@@ -26,6 +26,8 @@ Task-3: Creating Unit Testing environment using Jasmine and Karma, and Writing a
 8) Respective AuthService functions are called from the login and signup pages for registering the user details and checking the credentials of the user.
 9) After registering user details successfully, page will be redirected to login page using Router Module.
 10) Running the ionic appication using command `ionic serve`
+![](https://github.com/sindhusha-t/Ionic-app-1/raw/master/src/Screenshots/login%20page.png)
+![](https://github.com/sindhusha-t/Ionic-app-1/raw/master/src/Screenshots/registeration%20page.png)
 
 ### Task-2: Creating a mashup of 2 web service APIs related to the knowledge services/AI/machine Learning:
 1) Selected the following web services for the ionic app:   
@@ -43,6 +45,9 @@ Task-3: Creating Unit Testing environment using Jasmine and Karma, and Writing a
     * URL
     * Image related to the URL
 8) Both pages were added in the app.routing.ts file to display in the side menu items list.
+![](https://github.com/sindhusha-t/Ionic-app-1/raw/master/src/Screenshots/Classify%20text%20page.png)
+![](https://github.com/sindhusha-t/Ionic-app-1/raw/master/src/Screenshots/URL%20preview%20page%201.png)
+![](https://github.com/sindhusha-t/Ionic-app-1/raw/master/src/Screenshots/URL%20preview%20page%202.png)
 
 ### Task-3: Creating Unit Testing environment using Jasmine and Karma, and Writing at least 3 unit test cases for the ionic application.
 1) Karma and Jasmine testing tools are used for testing angularjs applications.
@@ -51,6 +56,11 @@ Task-3: Creating Unit Testing environment using Jasmine and Karma, and Writing a
 4) We have set localstorage with user details and verified credentials function.
 5) We have written unit testing for registration page by executing saveUserDetails function and expecting to have the values in the localstorage function.
 6) All the values set in the local storage will be removed after the unit testing is done.
+![](https://github.com/sindhusha-t/Ionic-app-1/raw/master/src/Screenshots/karma%20installation.png)
+![](https://github.com/sindhusha-t/Ionic-app-1/raw/master/src/Screenshots/login%20page%20testing.png)
+
+Deployed the basic Ionic application in Ionic Lab.
+![](https://github.com/sindhusha-t/Ionic-app-1/raw/master/src/Screenshots/ionic%20lab%20deploy.png)
 
 ### Conclusion:
 We have learnt how to write an android applications using Ionic. It is almost similar to developing web applications just that html pages differ by the tags.
